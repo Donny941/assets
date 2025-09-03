@@ -219,3 +219,66 @@ article img {
     width: 620px;
   }
 }
+@media screen and (min-width: 768px) {
+  body {
+    display: flex;
+  }
+  header {
+    background-color: #fef7e2;
+    padding: 1rem;
+    height: auto;
+    border-radius: unset;
+    width: 500px;
+  }
+  nav {
+    display: flex;
+    min-height: auto;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+  nav ul {
+    width: 100%;
+    flex-wrap: nowrap;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  nav li {
+    flex-grow: 1;
+    align-items: center;
+    width: 100%;
+    height: 90px;
+    font-size: 16px;
+  }
+
+  .shop {
+    order: -1;
+    width: 100%;
+    height: 90px;
+    font-size: 26px;
+    padding: auto;
+    gap: 15px;
+  }
+
+  li img {
+    width: 60px;
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    padding: 1rem;
+  }
+  h1 {
+    margin-left: 0;
+  }
+  .card {
+    width: 28%;
+  }
+
+  button {
+    width: 180px;
+  }
+}
