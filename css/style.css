@@ -11,7 +11,6 @@ header {
   background-color: #fef7e2;
   border-radius: 100px 100px 100px;
   padding: 2rem;
-  /* min-width: 600px; */
 }
 nav {
   display: flex;
@@ -158,4 +157,65 @@ article p {
 }
 article img {
   width: 400px;
+}
+
+@media screen and (min-width: 600px) {
+  body {
+    padding: unset;
+  }
+  header {
+    background-color: #fef7e2;
+    padding: 1rem;
+    height: auto;
+    border-radius: unset;
+  }
+  nav {
+    display: flex;
+    min-height: auto;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+  nav ul {
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+
+  nav li {
+    flex-grow: 1;
+    align-items: center;
+    width: auto;
+    height: 60px;
+    font-size: 16px;
+  }
+
+  .shop {
+    order: unset;
+    width: auto;
+    height: 80px;
+    font-size: 18px;
+    padding: 1rem;
+  }
+
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    gap: 20px;
+    width: 100%;
+  }
+  .card {
+    width: 48%;
+  }
+  h1 {
+    text-align: left;
+  }
+  h2 {
+    text-align: left;
+    font-size: 46px;
+  }
+  article img {
+    text-align: center;
+    width: 620px;
+  }
 }
